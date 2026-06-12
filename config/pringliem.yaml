@@ -1,0 +1,9 @@
+#atvērt roku gatavībā satvert bundžu - īkšķis lejup
+#aizvērt roku lai saķertu bundžu
+
+joint_names: [lh_FFJ1, lh_FFJ2, lh_FFJ3, lh_FFJ4, lh_LFJ1, lh_LFJ2, lh_LFJ3, lh_LFJ4, lh_LFJ5, lh_MFJ1, lh_MFJ2, lh_MFJ3, lh_MFJ4, lh_RFJ1, lh_RFJ2, lh_RFJ3, lh_RFJ4, lh_THJ1, lh_THJ2, lh_THJ3, lh_THJ4, lh_THJ5, lh_WRJ1, lh_WRJ2]
+
+tverieni:
+        atvert: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.222, -0.037, 0.0, 0.0]
+        saker: [0.598, 0.277, 0.673, 0.0, 0.598, 0.277, 0.673, 0.0, 0.0, 0.598, 0.277, 0.673, 0.0, 0.598, 0.277, 0.673, 0.0, 0.261, 0.0, -0.016, 1.222, -0.037, -0.073, 0.0]
+        ciesak: [0.7, 0.3, 0.7, 0.0, 0.7, 0.3, 0.7, 0.0, 0.0, 0.7, 0.3, 0.7, 0.0, 0.7, 0.3, 0.7, 0.0, 0.3, 0.0, -0.16, 1.222, -0.037, 0.073, 0.0]
